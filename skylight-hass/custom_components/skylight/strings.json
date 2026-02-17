@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Skylight Calendar Login",
+        "description": "Enter your Skylight account credentials.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "select_frame": {
+        "title": "Select Skylight Frame",
+        "description": "Choose which Skylight frame (household) to connect.",
+        "data": {
+          "frame_id": "Frame"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate with Skylight",
+        "description": "Your Skylight session has expired. Please log in again.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid email or password.",
+      "cannot_connect": "Unable to connect to Skylight. Please try again.",
+      "no_frames": "No Skylight frames found for this account.",
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This Skylight frame is already configured.",
+      "reauth_successful": "Re-authentication successful."
+    }
+  }
+}

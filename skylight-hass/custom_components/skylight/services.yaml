@@ -1,0 +1,62 @@
+create_event:
+  name: Create event
+  description: Create a new event on the Skylight calendar
+  fields:
+    summary:
+      name: Summary
+      description: The title of the event
+      required: true
+      example: "Family Dinner"
+      selector:
+        text:
+    start_time:
+      name: Start time
+      description: Start time in ISO format (e.g., 2024-01-15T18:00:00)
+      required: true
+      example: "2024-01-15T18:00:00"
+      selector:
+        text:
+    end_time:
+      name: End time
+      description: End time in ISO format (e.g., 2024-01-15T19:00:00)
+      required: true
+      example: "2024-01-15T19:00:00"
+      selector:
+        text:
+    location:
+      name: Location
+      description: The location of the event
+      required: false
+      example: "123 Main St"
+      selector:
+        text:
+    description:
+      name: Description
+      description: A description of the event
+      required: false
+      selector:
+        text:
+    all_day:
+      name: All day
+      description: Whether this is an all-day event
+      required: false
+      default: false
+      selector:
+        boolean:
+    category_ids:
+      name: Category IDs
+      description: List of category (family member) IDs to assign to this event
+      required: false
+      selector:
+        text:
+
+delete_event:
+  name: Delete event
+  description: Delete an event from the Skylight calendar
+  fields:
+    event_id:
+      name: Event ID
+      description: The ID of the event to delete
+      required: true
+      selector:
+        text:
